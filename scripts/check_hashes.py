@@ -21,7 +21,7 @@ def check(manifest_path):
         actual = sha256_of(entry["url"])
         if actual != entry["hash"]:
             print(f"{arch}: hash mismatch, got {actual}")
-            ok = True
+            ok = False
     return ok
 
 
